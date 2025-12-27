@@ -1,0 +1,60 @@
+# --- Python 編譯與快取 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- 虛擬環境 (Virtual Environments) ---
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+
+# --- 套件分發與建置 ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- 測試與覆蓋率 (Testing / Coverage) ---
+htmlcov/
+.tox/
+.nosetests
+.pytest_cache/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# --- Jupyter Notebook 快取 ---
+.ipynb_checkpoints
+
+# --- 環境變數與秘密資訊 (Secrets) ---
+.env
+.venv
+.secret
+*.pem
+*.key
+
+# --- IDE 特定檔案 (如 PyCharm, VS Code) ---
+.vscode/
+.idea/
+*.swp
+*.swo
