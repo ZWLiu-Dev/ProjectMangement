@@ -1,0 +1,25 @@
+# --- 自動偵測文字檔案並處理換行符號 (LF) ---
+* text=auto eol=lf
+
+# --- 強制特定副檔名使用 LF (推薦，避免跨平台混亂) ---
+*.py text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.toml text eol=lf
+
+# --- 標記二進制檔案 (不應被 Git 嘗試進行文字合併) ---
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.pyc binary
+
+# --- Web 相關檔案 ---
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
